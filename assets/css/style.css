@@ -1,0 +1,416 @@
+:root {
+  --gren-gray-scale-900: #002603;
+  --gren-gray-scale-800: #173b1a;
+  --gren-gray-scale-700: #2b572e;
+  --gren-gray-scale-600: #406b42;
+  --gren-gray-scale-500: #618062;
+  --gren-gray-scale-400: #7a997c;
+  --gren-gray-scale-300: #96b297;
+  --gren-gray-scale-200: #b4ccb4;
+  --gren-gray-scale-100: #dae5da;
+  --gren-gray-scale-50: #edf2ee;
+  --gray-scale-gray--900: #1a1a1a;
+  --gray-scale-gray--800: #333;
+  --gray-scale-gray--700: #4d4d4d;
+  --gray-scale-gray--600: #666;
+  --gray-scale-gray--500: #808080;
+  --gray-scale-gray--400: #999;
+  --gray-scale-gray--300: #b3b3b3;
+  --gray-scale-gray--200: #ccc;
+  --gray-scale-gray--100: #e6e6e6;
+  --gray-scale-gray--50: #f2f2f2;
+  --gray-scale-white: #fff;
+  --branding-success-bright: #84d187;
+  --branding-success: #00b207;
+  --branding-success-dark: #2c742f;
+  --branding-warning: #ff8a00;
+  --branding-error: #ea4b48;
+  --font-family: "Poppins", sans-serif;
+  --second-family: "Segoe Script", sans-serif;
+  --third-family: "Dancing Script", sans-serif;
+}
+
+iconify-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+}
+
+body {
+  font-family: var(--font-family);
+}
+
+/* =============== HEADER START ====================*/
+#header {
+  background-color: var(--gray-scale-gray--800);
+  color: var(--gray-scale-white);
+  padding: 12px 0;
+}
+
+#header span:first-child {
+  line-height: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#header .location,
+#header .sign_in {
+  display: inline-flex;
+  width: 50%;
+  gap: 8px;
+}
+
+#header span:last-child {
+  display: inline-flex;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 2;
+  color: var(--gray-scale-gray--300);
+}
+
+#header .sign_in {
+  display: flex;
+  gap: 40px;
+  justify-content: end;
+  font-size: 12px;
+}
+
+#header .sign_in select {
+  background-color: transparent;
+  color: var(--gray-scale-white);
+  border: none;
+  outline: none;
+  color: var(--gray-scale-gray--300);
+}
+
+#header .sign_in select option {
+  background-color: var(--gray-scale-gray--800);
+  color: var(--gray-scale-white);
+}
+
+#header .sign_in div:first-child {
+  display: flex;
+  gap: 5px;
+}
+
+#header .sign_in div:last-child {
+  line-height: 2;
+}
+
+#header .sign_in div:last-child a {
+  color: var(--gray-scale-white);
+  text-decoration: none;
+  color: var(--gray-scale-gray--300);
+}
+
+/* =============== HEADER END ======================*/
+
+/* =============== nav_headerIGATION START ====================*/
+
+#nav_header form input {
+  padding: 12px 44px;
+  outline: none;
+  border: 1px solid var(--gray-scale-gray--200);
+  border-radius: 6px 0 0 6px;
+  width: 400px !important;
+}
+
+#nav_header form {
+  position: relative;
+  display: flex;
+}
+
+#nav_header form span {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  line-height: 0;
+  color: #000000;
+}
+
+#nav_header form button {
+  background-color: var(--branding-success);
+  color: var(--gray-scale-white);
+  border: none;
+  padding: 14px 24px;
+  border-radius: 0 6px 6px 0;
+  width: 100px !important;
+}
+
+#nav_header .search_box {
+  /* background-color: var(--gray-scale-gray--100); */
+  display: flex;
+  justify-content: center;
+}
+
+#nav_header .cart_parent {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 20px;
+}
+
+#nav_header .cart_child_parent {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#nav_header .cart_parent span {
+  line-height: 0;
+  display: inline-flex;
+  align-items: center;
+}
+
+#nav_header .second span {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 120%;
+  color: var(--gray-scale-gray--700);
+}
+
+#nav_header .second p {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 100%;
+  color: var(--gray-scale-gray--900);
+}
+
+#nav_header .cart_child_parent .cart {
+  position: relative;
+}
+
+#nav_header .cart_child_parent small {
+  background-color: #00b207;
+  height: 18px;
+  width: 18px;
+  display: inline-block;
+  border-radius: 50%;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: -1px;
+  right: -3px;
+}
+
+#nav_header .first {
+  position: relative;
+}
+
+#nav_header .first::after {
+  content: "";
+  position: absolute;
+  width: 1px;
+  height: 100%;
+  background: #00260354;
+  right: -10px;
+}
+
+nav {
+  background: var(--gray-scale-gray--50) !important;
+  padding: 0 !important;
+}
+
+nav .nav_dropdown {
+  background-color: var(--branding-success) !important;
+  border-radius: 0;
+  border: none;
+  padding: 14px 24px;
+  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+nav .parent_dropdown {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--gray-scale-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+}
+
+
+
+.parent_dropdown.dropdown-toggle::after {
+  display: none;
+}
+
+nav .parent_dropdown_list {
+  width: 100%;
+  border-radius: 0;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+}
+
+nav .parent_dropdown_list li {
+  padding: 3px 0;
+}
+
+nav .middle_menu {
+  margin-left: 32px;
+  display: flex;
+  align-items: center;
+}
+
+nav .middle_menu li:first-child a {
+  background-color: transparent;
+  border: none;
+  font-family: var(--font-family);
+}
+nav .middle_menu li a{
+  color: var(--gray-scale-gray--500);
+
+}
+nav .middle_menu li:first-child a:focus {
+  color: var(--gray-scale-gray--500);
+}
+nav .nav_phone{
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+}
+nav .nav_phone a{
+  text-decoration: none;
+  color: #000000;
+}
+
+/* =============== MAIN NAVIGATION LINK CLEANUPS ==================== */
+nav.navbar {
+  background-color: var(--gray-scale-gray--50) !important;
+  border-bottom: 1px solid var(--gray-scale-gray--100);
+  height: 56px; /* Matches the Figma layout wrapper spec */
+}
+
+/* Base style for navbar center links */
+nav .middle_menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav .middle_menu .nav-link {
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--gray-scale-gray--600) !important;
+  display: flex;
+  align-items: center;
+  padding: 0 !important;
+  transition: color 0.2s ease-in-out;
+}
+
+/* Tiny spacing adjustment for custom chevron indicators */
+nav .middle_menu .nav-link .arrow_ms {
+  margin-left: 4px;
+  color: var(--gray-scale-gray--400);
+}
+
+/* Hover and Active highlights matching organic palette */
+nav .middle_menu .nav-link:hover,
+nav .middle_menu .nav-link.active {
+  color: var(--branding-success) !important;
+}
+
+nav .middle_menu .nav-link:hover .arrow_ms,
+nav .middle_menu .nav-link.active .arrow_ms {
+  color: var(--branding-success);
+}
+
+/* Custom Lean Dropdown Structure */
+.custom_nav_dropdown {
+  position: relative;
+}
+
+.custom_dropdown_menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: var(--gray-scale-white);
+  min-width: 180px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.08);
+  list-style: none;
+  padding: 8px 0;
+  margin: 0;
+  border-radius: 4px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.2s ease;
+  z-index: 999;
+}
+
+.custom_dropdown_menu li a {
+  display: block;
+  padding: 8px 16px;
+  color: var(--gray-scale-gray--700);
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.custom_dropdown_menu li a:hover {
+  background-color: var(--gray-scale-gray--50);
+  color: var(--branding-success);
+}
+
+/* Smooth CSS Dropdown Trigger on Hover */
+.custom_nav_dropdown:hover .custom_dropdown_menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+/* Remove Bootstrap's automatic default arrow */
+.dropdown-toggle::after,
+nav .middle_menu .nav-link::after {
+    display: none !important;
+}
+
+/* Perfect vertical alignment for the entire navbar strip */
+nav.navbar {
+  background-color: var(--gray-scale-gray--50) !important;
+  border-bottom: 1px solid var(--gray-scale-gray--100);
+  height: 56px; /* Forces explicit pixel height matching Figma layout */
+  padding: 0 !important;
+}
+
+/* Ensure the navbar structural row aligns perfectly in the middle */
+nav.navbar .container {
+  display: flex;
+  align-items: center; 
+  height: 100%;
+}
+
+/* Adjust the categories button to sit squarely within that 56px height */
+nav .nav_dropdown {
+  background-color: var(--branding-success) !important;
+  border-radius: 0;
+  border: none;
+  height: 56px; /* Matches the navbar container exactly */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 24px; /* Horizontal padding only, height handles vertical sizing */
+}
+/* Remove the bullet points from the dropdown list items */
+nav .parent_dropdown_list li {
+  list-style: none !important;
+  padding: 3px 0;
+}
+/* =============== nav_headerIGATION END ======================*/
